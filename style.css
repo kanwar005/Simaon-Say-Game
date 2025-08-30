@@ -1,0 +1,74 @@
+body {
+    text-align: center;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 20%;
+    margin: 2rem;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    padding-left: 2rem;
+}
+
+.red {
+    background-color: #f4a261;
+}
+
+.blue {
+    background-color: #264653;
+}
+
+.green {
+    background-color: #2a9d8f;
+}
+
+.yellow {
+    background-color: #e9c46a;
+}
+
+.flash {
+    background-color: white;
+}
+
+.play {
+    height: 50px;
+    width: 150px;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+}
+
+.btn-press {
+    display: flex;
+    justify-content: center;
+}
+
+ .btn-start {
+    background-color: #1b98e0;
+    font-size: 1.5rem;
+}
+
+.btn-restart {
+    background-color: #1b98e0;
+    font-size: 1.5rem;
+} 
+
+@media(min-width: 375px) {
+    .btn {
+        height: 160px;
+        width: 160px;
+        border: 2px solid black;
+        border-radius: 20%;
+        margin: 2rem;
+    }
+}
